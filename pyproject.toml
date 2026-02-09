@@ -1,5 +1,5 @@
 [project]
-name = "mcp-simple-tool"
+name = "iflow-mcp_kirill-markin-mcp-simple-tool"
 version = "0.1.0"
 description = "A simple MCP server exposing a website fetching tool"
 readme = "README.md"
